@@ -172,7 +172,9 @@ build\msitool_x64.exe gui setup.msi         :: 启动 GUI 并直接打开一个�
 
 ## 安装
 
-本项目目前**不发布预编译二进制**（见 [TODO](#todo)）。从源码构建后，把 `build\msitool_x64.exe` 复制到任意目录并加入 `PATH` 即可：
+可直接从 [GitHub Releases](https://github.com/x500x/msitool/releases) 下载预编译的单文件可执行程序（`msitool_x64.exe` / `msitool_x86.exe`，附 `SHA256SUMS.txt`），下载后双击即可打开图形界面，或在终端中作为命令行工具使用。
+
+也可以从源码自行构建，然后把 `build\msitool_x64.exe` 复制到任意目录并加入 `PATH`：
 
 ```bat
 setx PATH "%PATH%;E:\work\winmsi\build"

@@ -2,9 +2,18 @@
 
 本项目遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/) 格式，版本号遵循 [SemVer](https://semver.org/lang/zh-CN/)。
 
-尚未发布正式 Release / tag，以下变更均视为 **`Unreleased`**，按类别记录。
-
 ## [Unreleased]
+
+## [1.0.0] - 2026-12-15
+
+首个正式版本，提供单文件、零外部依赖的 MSI/MSP 查看、解包、打包、Transform 与安装效果导出能力，包含命令行（CLI）与纯 Win32 自绘 Fluent 图形界面（GUI）。
+
+### 发布产物与 SHA-256 校验值
+
+| 文件 | 架构 | SHA-256 |
+| --- | --- | --- |
+| `msitool_x64.exe` | Windows x64 | `773afc2a508956ff9982a8730afe6d618b7aad4e3cb11b29687ebc7db4611c90` |
+| `msitool_x86.exe` | Windows x86 | `e9633a415e36d1ede0ee9802ed528b68fb9259d731086cc04f8c141fac50582a` |
 
 ### Added
 
@@ -112,8 +121,11 @@
 - `pack` 默认不再因单个文件 > 2 GiB 直接失败，改为伴随 layout 文件；空目录默认在安装时保留。
 - `InstallExecuteSequence` / `AdminExecuteSequence` 补齐资源相关的标准动作与 `CreateFolders`。
 
+[Unreleased]: https://github.com/x500x/msitool/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/x500x/msitool/releases/tag/v1.0.0
+
 ---
 
-## 发布约定（暂定）
+## 发布约定
 
-打 tag 时把 `Unreleased` 的内容归入新版本（例如 `0.1.0`），补充日期、变更摘要与对应的构建产物校验值；格式参考本文件顶部链接。
+打 tag 时把 `Unreleased` 的内容归入新版本，补充日期、变更摘要与对应的构建产物校验值；格式参考本文件顶部链接。
